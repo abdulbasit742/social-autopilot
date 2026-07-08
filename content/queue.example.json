@@ -1,0 +1,18 @@
+[
+  {
+    "id": "physixplore-launch",
+    "project": "PhysiXplore",
+    "link": "https://qvlabs.space",
+    "base": "Built PhysiXplore: an interactive physics visualization platform. 50+ real-time simulations from projectile motion to quantum mechanics. Adjust parameters, watch trajectories and graphs update live. Free for every student, no sign-up. Stop memorizing formulas — see the physics. https://qvlabs.space",
+    "hashtags": ["EdTech", "Physics", "Pakistan", "BuildInPublic"],
+    "posted": false
+  },
+  {
+    "id": "pes-innovation-os",
+    "project": "PES Innovation OS",
+    "link": "https://entreprenuership.space",
+    "base": "Launched PES Innovation OS: an AI startup launcher. It matches co-founders by skills and compatibility, turns ideas into fund-ready startups with pitch decks and traction tracking, and connects founders to investors. From concept to funding, one platform. https://entreprenuership.space",
+    "hashtags": ["Startups", "AI", "Entrepreneurship", "Pakistan"],
+    "posted": false
+  }
+]

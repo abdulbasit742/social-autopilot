@@ -1,0 +1,21 @@
+{
+  "name": "social-autopilot",
+  "version": "0.1.0",
+  "description": "Autonomous multi-platform social media poster. Generate + auto-publish to LinkedIn, X, Facebook, Instagram. Cron-driven, zero-touch.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "post": "node scripts/post-now.js",
+    "generate": "node scripts/generate.js",
+    "dry-run": "DRY_RUN=true node src/index.js",
+    "doctor": "node scripts/doctor.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "license": "MIT"
+}

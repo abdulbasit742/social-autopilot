@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.local
+*.log
+content/queue.json
+content/posted/
+.DS_Store
